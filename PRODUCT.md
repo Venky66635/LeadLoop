@@ -5,7 +5,7 @@
 web
 
 ## Users
-A gym operator managing trial sessions and visitors asking to try the gym. A hiring manager should be able to follow a complete example.
+A gym operator managing trial sessions and visitors asking to try the gym.
 
 ## Product Purpose
 Capture permission to follow up, prioritise missed replies and log trial bookings. Compare the enquiry-to-booking rate, median first reply, missed deadlines and active usage.
@@ -14,7 +14,7 @@ Capture permission to follow up, prioritise missed replies and log trial booking
 A trial request has a deadline and a next action. Only a human can record a reply or a confirmed appointment. A saved draft is never a reply.
 
 ## Operating Context
-The selected use case is a gym. Proposed workflow pending observation and three operator interviews. Start with a form and baseline spreadsheet. The packaged app runs locally. Firebase handles email/password and Google sign-in. Each operator’s profile, enquiries and activity stay in local SQLite. A standalone, synthetic demo lets the candidate present without a server.
+The selected use case is a gym. The proposed workflow awaits observation and conversations with three operators. Start with a form and baseline spreadsheet. The packaged app runs locally. Firebase handles email/password and Google sign-in. Each operator's profile, enquiries and activity stay in local SQLite. A standalone, synthetic demo works without a server.
 
 ## Capabilities and Constraints
 No automatic sending or health fields. Require permission, minimise details, support opt-out and erasure. The proposed two-hour and 24-hour intervals, one coach, 30-minute sessions and email channel await validation with the operator.
