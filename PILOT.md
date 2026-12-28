@@ -24,7 +24,7 @@ Observe a shift with permission. Trace an anonymous request from arrival to firs
 
 ## Agree on a small test
 
-Obtain an operator’s explicit agreement before using any real records. Document the dates, purpose, staff access, permitted data, retention period, deletion process, right to stop, and whether anonymous findings can be shown to a hiring manager. Keep evidence of permission privately. Consent for a visitor to receive trial emails is separate.
+Obtain an operator’s explicit agreement before using any real records. Document the dates, purpose, staff access, permitted data, retention period, deletion process, right to stop, and any permitted use of anonymous findings. Keep evidence of permission privately. Consent for a visitor to receive trial emails is separate.
 
 Suggested comparison for discussion with the operator: two equal 14-day intake periods with the same weekdays, channels, coach capacity and opening hours. Allow seven additional days after each window for outcomes. Freeze each result then. Do not move unresolved baseline requests into the pilot count. Use the same deadline definition in both periods. If reminders would violate agreed contact hours, change the prototype and retest first.
 
