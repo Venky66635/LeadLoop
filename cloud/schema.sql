@@ -1,0 +1,32 @@
+CREATE TABLE IF NOT EXISTS operators (
+ uid TEXT PRIMARY KEY,
+ name TEXT NOT NULL,
+ gym TEXT NOT NULL,
+ form_id TEXT UNIQUE NOT NULL,
+ serial INTEGER NOT NULL DEFAULT 0,
+ revision INTEGER NOT NULL DEFAULT 0,
+ mutation TEXT NOT NULL DEFAULT '',
+ created_at INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS sessions (
+ token_hash TEXT PRIMARY KEY,
+ uid TEXT NOT NULL REFERENCES operators(uid) ON DELETE CASCADE,
+ context TEXT NOT NULL UNIQUE,
+ expires INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS sessions_expiry ON sessions(expires);
+CREATE INDEX IF NOT EXISTS session_owner ON sessions(uid);
+CREATE TABLE IF NOT EXISTS enquiries (
+ uid TEXT NOT NULL REFERENCES operators(uid) ON DELETE CASCADE,
+ id INTEGER NOT NULL,
+ details TEXT NOT NULL,
+ PRIMARY KEY(uid,id)
+);
+CREATE TABLE IF NOT EXISTS activity_log (
+ id INTEGER PRIMARY KEY,
+ uid TEXT NOT NULL REFERENCES operators(uid) ON DELETE CASCADE,
+ at INTEGER NOT NULL,
+ event TEXT NOT NULL,
+ enquiry_id INTEGER
+);
+CREATE INDEX IF NOT EXISTS logs_owner ON activity_log(uid,enquiry_id,at);

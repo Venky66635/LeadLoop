@@ -1,0 +1,9 @@
+data/
+*.sqlite*
+.env*
+node_modules/
+firebase.web.json
+cloud/dist/
+LeadLoop-Demo.html
+.impeccable/review/
+.impeccable/config.local.json

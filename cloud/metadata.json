@@ -1,0 +1,54 @@
+{
+  "main_module": "worker.js",
+  "compatibility_date": "2026-12-28",
+  "bindings": [
+    {
+      "name": "ASSETS",
+      "type": "assets"
+    },
+    {
+      "name": "DB",
+      "type": "d1",
+      "database_id": "f346fe1c-9f14-456c-9091-a386c60b4928"
+    },
+    {
+      "name": "LIMIT",
+      "type": "ratelimit",
+      "namespace_id": "5830249",
+      "simple": {
+        "limit": 40,
+        "period": 60
+      }
+    }
+  ],
+  "assets": {
+    "config": {
+      "html_handling": "none",
+      "run_worker_first": [
+        "/",
+        "/index.html",
+        "/api/*",
+        "/demo",
+        "/trial",
+        "/trial/*",
+        "/dashboard"
+      ]
+    }
+  },
+  "placement": {
+    "mode": "smart"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 0.05,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": false
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.01
+    },
+    "redact_query_string": true
+  }
+}

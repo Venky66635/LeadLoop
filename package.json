@@ -1,0 +1,22 @@
+{
+  "name": "leadloop",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "build:cloud": "npm run build:auth && node cloud/build.cjs",
+    "test": "node --test test.js",
+    "build:auth": "esbuild firebase-client.js --bundle --format=esm --target=es2022 --minify --legal-comments=inline --outfile=public/firebase.bundle.js"
+  },
+  "dependencies": {
+    "firebase": "13.5.1",
+    "firebase-admin": "14.7.0",
+    "jose": "6.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
